@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CHANGELOG.md"
-hash = "ba2de3b5ce78b83c74f5a6feead0fa9982105485c67ba3a59af1b0ea13869f9d"
+hash = "ab87f16a81f0fc5ec1d937316a1168a5e7730f0878f231d77cd604e12139724f"
 
 [[files]]
 file = "LICENSE.txt"
@@ -676,7 +676,7 @@ metafile = true
 
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"
-hash = "62eaf7c193d20dbec89944f6e1401ce64a80d8d704830a988d24c1498d8316e2"
+hash = "a71c5d8a681bc8d891495e166a75de7715007ae8509b5bb45904763b0eae5224"
 metafile = true
 
 [[files]]
