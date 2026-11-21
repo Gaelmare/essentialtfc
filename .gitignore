@@ -18,3 +18,4 @@ cacert.pem
 /tmp/
 *.tzst
 __pycache__
+server

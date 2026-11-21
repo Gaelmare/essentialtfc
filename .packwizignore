@@ -25,3 +25,4 @@ tools/
 /tmp/
 *.tzst
 completion.sh
+server
