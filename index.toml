@@ -446,7 +446,7 @@ metafile = true
 
 [[files]]
 file = "mods/creativecore.pw.toml"
-hash = "5821cab36620a84eb7306b155ed4492da246c92d27b3ee3eff97af1f43ca129c"
+hash = "553c7e590281e3fa5621f54ae34b8bbfa755baab952bc82ec178599bd346aeb3"
 metafile = true
 
 [[files]]
@@ -561,7 +561,7 @@ metafile = true
 
 [[files]]
 file = "mods/littletiles.pw.toml"
-hash = "258df31d3b0aec209a7cacb87634a6e6c62883a8e40ae1a36dd7a6721d77206c"
+hash = "790fb96cbf8b0fff5c2a72011d8effbd67282689635893f41c4924b218f76d85"
 metafile = true
 
 [[files]]
