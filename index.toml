@@ -10,7 +10,7 @@ hash = "33c42f6adbfec0327ebfbc2eaa58bff1e29f3d0efc054dd828eabdc0b52c14a4"
 
 [[files]]
 file = "README.md"
-hash = "1cdb905478db1d91f812d5f2f03bd688ff95699c73155b365de454634ff7e46c"
+hash = "717de4d20300950bfeca9a370da24c3a18b001e6dc6638de0582c385197dee3d"
 
 [[files]]
 file = "config/fallingtree.json"
@@ -582,11 +582,6 @@ metafile = true
 [[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "2bdee19bd39b4bd411d7c858a7978ca9d2bdda41c1cf15920ea6be0014663f79"
-metafile = true
-
-[[files]]
-file = "mods/no-chat-restrictions.pw.toml"
-hash = "f1c4a7b50d7a41fc1a2e25b4c930c53a38c3a22f8f897b2c3302cae47a8f9a36"
 metafile = true
 
 [[files]]
