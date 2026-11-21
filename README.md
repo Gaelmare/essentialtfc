@@ -39,6 +39,7 @@ Mod List:
 - Lithium (Fabric/NeoForge)
 - LittleTiles
 - MakeUp - Ultra Fast | Shaders
+- MezzConfig
 - ModernFix
 - Mouse Tweaks
 - No Chat Restrictions

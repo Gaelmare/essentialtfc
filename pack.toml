@@ -7,8 +7,8 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "1abfeacae3f17ee4a74527da00883bd8fe4b4d521e4ab5be543819e898176752"
+hash = "a669a107a964945e1bf479eef47185d4ce752558b08d22d253843fc54812311e"
 
 [versions]
 minecraft = "1.21.1"
-neoforge = "21.1.262"
+neoforge = "21.1.267"

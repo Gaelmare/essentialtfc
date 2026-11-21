@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CHANGELOG.md"
-hash = "a9dd06e9b0ba3f2ea4198633e316c316f2321f840249184c3b0c9e38ecb7c431"
+hash = "ba2de3b5ce78b83c74f5a6feead0fa9982105485c67ba3a59af1b0ea13869f9d"
 
 [[files]]
 file = "LICENSE.txt"
@@ -10,7 +10,7 @@ hash = "33c42f6adbfec0327ebfbc2eaa58bff1e29f3d0efc054dd828eabdc0b52c14a4"
 
 [[files]]
 file = "README.md"
-hash = "a69da2fea7645ab98fa477a7686e52c126a63be42af66a0acf1280962c475d43"
+hash = "1cdb905478db1d91f812d5f2f03bd688ff95699c73155b365de454634ff7e46c"
 
 [[files]]
 file = "config/fallingtree.json"
@@ -567,6 +567,11 @@ metafile = true
 [[files]]
 file = "mods/makeup-ultra-fast-shader.pw.toml"
 hash = "9ae348e6a86750b68b4abc66044f6ec18ca90818d4d3a16e7aba7ee16bf971fa"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "5d445e2ad3f047becc67fec1e8f3bf6fe22ade3a443ec301590d54d0f3b91f3a"
 metafile = true
 
 [[files]]
