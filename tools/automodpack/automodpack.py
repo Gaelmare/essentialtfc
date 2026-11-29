@@ -39,6 +39,9 @@ CONTENT = 'automodpack/host-modpack/automodpack-content.json'
 DEPLOY = """\
 # Deploying {name} {version} to the AutoModpack server
 
+The server must run NeoForge {loader} (Minecraft {mc}), the version the pack is built on.
+If it runs another build, install {loader} before starting it with this bundle.
+
 Stop the server first. Leave `automodpack/.private/` and `automodpack/automodpack-client.json`
 alone: they hold the server's keys and aren't in this bundle.
 
@@ -230,6 +233,8 @@ def build(args):
     server_only = sorted(p for p in server if p.startswith('/mods/') and p not in host)
     (out / 'DEPLOY.md').write_text(DEPLOY.format(
         name=manifest['name'], version=manifest['version'],
+        loader=manifest['minecraft']['modLoaders'][0]['id'].split('-', 1)[-1],
+        mc=manifest['minecraft']['version'],
         server_only='\n'.join(f'- `{p[len("/mods/"):]}`' for p in server_only)))
     (base / f'{out.name}-expected.json').write_text(json.dumps({
         'name': manifest['name'],

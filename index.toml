@@ -425,6 +425,10 @@ hash = "cc888683261fba06445e24a322a97593fb7c06d4ee11005660734f5be6bd436a"
 metafile = true
 
 [[files]]
+file = "mods/cepalesstfc-1.2.0.jar"
+hash = "07205b77c1ffc2ff2db452caa304d1d1cea775d32bc6b5cf8acac4313de49ef1"
+
+[[files]]
 file = "mods/chloride.pw.toml"
 hash = "144d4bd742122408670a1453c889191a15cb4a7912956dbe8db6518fe1a26b2f"
 metafile = true
@@ -446,7 +450,7 @@ metafile = true
 
 [[files]]
 file = "mods/creativecore.pw.toml"
-hash = "553c7e590281e3fa5621f54ae34b8bbfa755baab952bc82ec178599bd346aeb3"
+hash = "5821cab36620a84eb7306b155ed4492da246c92d27b3ee3eff97af1f43ca129c"
 metafile = true
 
 [[files]]
@@ -561,7 +565,7 @@ metafile = true
 
 [[files]]
 file = "mods/littletiles.pw.toml"
-hash = "790fb96cbf8b0fff5c2a72011d8effbd67282689635893f41c4924b218f76d85"
+hash = "258df31d3b0aec209a7cacb87634a6e6c62883a8e40ae1a36dd7a6721d77206c"
 metafile = true
 
 [[files]]
