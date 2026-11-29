@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CHANGELOG.md"
-hash = "da97d46efa6d4b74b4004198f034bbe3b969efbc1094f00f223f95d8f0d85ba9"
+hash = "b210970b6d9dda7b50dd94990ceec36df348dbe8b07452628738fd5d325e4a98"
 
 [[files]]
 file = "LICENSE.txt"
@@ -10,7 +10,7 @@ hash = "33c42f6adbfec0327ebfbc2eaa58bff1e29f3d0efc054dd828eabdc0b52c14a4"
 
 [[files]]
 file = "README.md"
-hash = "1cdb905478db1d91f812d5f2f03bd688ff95699c73155b365de454634ff7e46c"
+hash = "971959bcc06e32345f62f3581be7a93d497c64b39829140d2417f00f32607287"
 
 [[files]]
 file = "config/fallingtree.json"
@@ -425,10 +425,6 @@ hash = "cc888683261fba06445e24a322a97593fb7c06d4ee11005660734f5be6bd436a"
 metafile = true
 
 [[files]]
-file = "mods/cepalesstfc-1.2.0.jar"
-hash = "07205b77c1ffc2ff2db452caa304d1d1cea775d32bc6b5cf8acac4313de49ef1"
-
-[[files]]
 file = "mods/chloride.pw.toml"
 hash = "144d4bd742122408670a1453c889191a15cb4a7912956dbe8db6518fe1a26b2f"
 metafile = true
@@ -591,6 +587,11 @@ metafile = true
 [[files]]
 file = "mods/no-chat-restrictions.pw.toml"
 hash = "1b6992bbce7bb400e5cc57769879c86271db2933a578afd9ea3d9f177a35a920"
+metafile = true
+
+[[files]]
+file = "mods/no-onions-tfc.pw.toml"
+hash = "e01c6fe876ea2f6e6df58aac378a52a306235ab7c56c79ddf207e3d2cab6789b"
 metafile = true
 
 [[files]]
