@@ -1,0 +1,13 @@
+name = "No Onions TFC"
+filename = "cepalesstfc-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "017d16cf46b20ac56acd96d15a25c9cb378e2897"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9764010
+project-id = 1825131

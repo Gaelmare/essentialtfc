@@ -43,6 +43,7 @@ Mod List:
 - ModernFix
 - Mouse Tweaks
 - No Chat Restrictions
+- No Onions TFC
 - Patchouli
 - Photon Shader
 - Rhino

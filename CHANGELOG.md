@@ -3,6 +3,7 @@
 
 ## 3.0.20
   - Water Flasks updated
+  - No Onions TFC added as a mod! #blamePak
 
 ## 3.0.19
   - many updated mods
