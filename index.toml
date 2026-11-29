@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CHANGELOG.md"
-hash = "da97d46efa6d4b74b4004198f034bbe3b969efbc1094f00f223f95d8f0d85ba9"
+hash = "41fbdc1cc34364f029318315097db25251e816f766b1b1b84d31dd1feb8f6fc8"
 
 [[files]]
 file = "LICENSE.txt"
@@ -450,7 +450,7 @@ metafile = true
 
 [[files]]
 file = "mods/creativecore.pw.toml"
-hash = "5821cab36620a84eb7306b155ed4492da246c92d27b3ee3eff97af1f43ca129c"
+hash = "ff2e6f93572fef4085df0a056fe1184305d59607f0c23fe68e1861a9e1b73e7e"
 metafile = true
 
 [[files]]
@@ -565,7 +565,7 @@ metafile = true
 
 [[files]]
 file = "mods/littletiles.pw.toml"
-hash = "258df31d3b0aec209a7cacb87634a6e6c62883a8e40ae1a36dd7a6721d77206c"
+hash = "1abd5299884a4edba504e16ba751505c2ec50c3f6aea6bb7fdb4e5598f4ed3b0"
 metafile = true
 
 [[files]]

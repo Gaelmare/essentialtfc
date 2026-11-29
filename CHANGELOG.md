@@ -1,3 +1,6 @@
+## 3.0.20+LT
+  - Updated LittleTiles and CreativeCore for client join crash fixes?
+
 ## 3.0.20
   - Water Flasks updated
 

@@ -1,13 +1,13 @@
 name = "VitalTFC"
 author = "Gaelmare"
-version = "3.0.20"
+version = "3.0.20+LT"
 description = "Vital TFC is the modpack I would play with Vanilla TFC 1.21"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "8c502ee323d7f12c1cee3885dfb4448893e45c91920d04636d5ab9e50dad96d8"
+hash = "1f34b7d2ae230363236726a57e869b0a7192555cc7823ae0fe33d2ac93a95dfd"
 
 [versions]
 minecraft = "1.21.1"
