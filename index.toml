@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CHANGELOG.md"
-hash = "f53a0f712e2c560a31de7ffa78b87470f18cd3ac6f38f9745c658c10559ca70d"
+hash = "75c5994414236db6dfe97f1a0116284fe44979c72645290200ad36fc5e497d2c"
 
 [[files]]
 file = "LICENSE.txt"
@@ -501,7 +501,7 @@ metafile = true
 
 [[files]]
 file = "mods/water-flasks.pw.toml"
-hash = "c8377d50dafad4324098cec0041f5b51b87dfb4dda629e7ef0858cfeae55d95d"
+hash = "331094af0e66bc64dd9e71019ce9b101de163d99cb4edde0c4cadd04dabe1bdb"
 metafile = true
 
 [[files]]

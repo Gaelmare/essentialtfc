@@ -1,13 +1,13 @@
 name = "EssentialTFC"
 author = "Gaelmare"
-version = "3.0.19"
+version = "3.0.20"
 description = "Beginner's TerraFirmaCraft modpack"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "735fde8d2fb10109a5485f4878ab258280d75f25e04f0fbd8ddec6e8d52e572d"
+hash = "15987759a66c8ecfb81cc72bf647cc0c899f213d1cbdd868a57275a43997c070"
 
 [versions]
 minecraft = "1.21.1"
