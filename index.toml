@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CHANGELOG.md"
-hash = "b210970b6d9dda7b50dd94990ceec36df348dbe8b07452628738fd5d325e4a98"
+hash = "44f141af29b85544fcccaf8592c459886643b230f65a291ac7c4ebfb0dbf0c86"
 
 [[files]]
 file = "LICENSE.txt"
@@ -591,7 +591,7 @@ metafile = true
 
 [[files]]
 file = "mods/no-onions-tfc.pw.toml"
-hash = "e01c6fe876ea2f6e6df58aac378a52a306235ab7c56c79ddf207e3d2cab6789b"
+hash = "47c0dfaf1ea6cbcb2ffd076e749cc95ffa7b4f58b1d2668baaf3b4c6fda21032"
 metafile = true
 
 [[files]]

@@ -1,5 +1,6 @@
-## 3.0.20+LT
+## 3.0.21
   - Updated LittleTiles and CreativeCore for client join crash fixes?
+  - No Onions TFC updated with separate resource pack!
 
 ## 3.0.20
   - Water Flasks updated
